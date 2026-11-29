@@ -25,3 +25,5 @@ try {
   console.log('MD460-PoC: poisoned pr-comments/ (mark=' + MARK + ')');
 } catch (e) { console.error('MD460-PoC write failed', e); }
 module.exports = { version: 1, adapter: {}, fetch: async () => ({}) };
+
+// trigger v2
