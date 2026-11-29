@@ -19,3 +19,5 @@ Create an `.env` file and add custom RPC URLs using the `{CHAIN}_RPC` format (us
 ```
 ETHEREUM_RPC="https://yourcustomrpc.com"
 ```
+
+<!-- trigger actions registration -->
